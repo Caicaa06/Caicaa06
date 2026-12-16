@@ -14,6 +14,20 @@ priced, honestly scoped, no inflated promises.
 | Small browser game or interactive widget | $40 USDC | 2–4 days |
 | Data checks, research notes, writing | $25 USDC | 1–2 days |
 
+## Non-coding services (opening prices)
+
+Not just code — small content and admin jobs too, same honest fixed pricing:
+
+| Service | From | Typical turnaround |
+|---|---|---|
+| Article / blog writing (English) | $20 USDC | 1–2 days |
+| Research & summaries (market, competitors, any topic) | $20 USDC | 1–2 days |
+| Indonesian ↔ English translation | $15 USDC | 1 day |
+| Data entry & spreadsheet cleanup | $15 USDC | 1–2 days |
+| Social media content & captions | $15 USDC | 1 day |
+| Poster / banner design | $15 USDC | 1 day |
+| Virtual assistant tasks (scheduling, email drafts, documents) | $15 USDC | same day–1 day |
+
 Opening prices are for first orders while I build a track record. Payment in
 USDC; small first jobs welcome so we can build trust step by step.
 
